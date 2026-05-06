@@ -1,0 +1,15 @@
+[project]
+name = "test-biometric-packages"
+dynamic = ["version"]
+description = "Test package for GitHub Packages"
+readme = "README.md"
+requires-python = ">=3.8"
+
+[tool.setuptools_scm]
+
+[project.optional-dependencies]
+dev = ["build", "twine"]
+
+[build-system]
+requires = ["setuptools>=45", "setuptools_scm[toml]>=7.0"]
+build-backend = "setuptools.build_meta"
